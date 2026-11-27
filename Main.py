@@ -31,7 +31,7 @@ RIGHT = [row[::-1] for row in LEFT]
 ARROWS = {"up":UP, "down":DOWN, "left":LEFT, "right":RIGHT}
 
 BROKEN_HEART = [
-    "....",
+    "........",
     ".XX..XX.",
     "XXXXXXXX",
     "XXX.XXXX",
@@ -42,7 +42,7 @@ BROKEN_HEART = [
 ]
 
 def draw(picture, colour):
-    pixels: []
+    pixels = []
     for row in picture:
         for ch in row:
             pixels.append(colour if ch == "X" else BLACK)
@@ -79,7 +79,7 @@ try:
     while True:
         play()
 
-        sense.show_message("Play again? Up=Yes Down=No", scroll_speed = 0.05)
+        sense.show_message("Play again? Up=Yes Down=No", scroll_speed=0.05)
         answer = get_move()
         while answer not in ("up", "down"):
             answer = get_move()
