@@ -46,7 +46,9 @@ def draw(picture, colour):
     for row in picture:
         for ch in row:
             pixels.append(colour if ch == "X" else BLACK)
-            sense.set_pixels(pixels)
+            
+    
+    sense.set_pixels(pixels)
 
 def get_move():
     while True:
